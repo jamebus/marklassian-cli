@@ -10,7 +10,7 @@
   },
   "type": "module",
   "dependencies": {
-    "marklassian": "^1.2.1"
+    "marklassian": "^1.3.0"
   },
   "bin": {
     "marklassian": "cli.js"
